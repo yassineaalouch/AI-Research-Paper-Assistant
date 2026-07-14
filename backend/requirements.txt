@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+python-dotenv
+sse-starlette
+google-genai
+anthropic
+faiss-cpu
+numpy
+PyMuPDF
